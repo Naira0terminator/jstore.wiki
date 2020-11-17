@@ -4,6 +4,10 @@ Jstore commands were made to mimic a key value databases api so if you've ever u
 * [Set](https://github.com/Naira0terminator/jstore/wiki/Commands#set)
 * [Get](https://github.com/Naira0terminator/jstore/wiki/Commands#get)
 * [Delete](https://github.com/Naira0terminator/jstore/wiki/Commands#delete)
+* [Clear](https://github.com/Naira0terminator/jstore/wiki/Commands#clear)
+* [Push](https://github.com/Naira0terminator/jstore/wiki/Commands#push)
+
+***
 
 ### Set
 sets data to a given header. the data can be anything except a nested javascript object a normal one is fine.
@@ -21,7 +25,7 @@ jstore.set('header', {
   array: ['e0', 'e1, 'e2', 'e3']
   });
 ```
-
+***
 ### Get
 Gets data from a provided header and key. if no key is provided then it will get the header as a class that has most of the normal jstore commands.
 
@@ -36,7 +40,7 @@ header.set('key', 'value);
 
 console.log(header.get('key'); // Output: value
 ```
-
+***
 ### Delete
 Deletes a key or a header of no key is provided.
 
@@ -48,3 +52,22 @@ jstore.delete('header', 'key');
 // deletes a header
 jstore.delete('header');
 ```
+***
+### Clear
+Clears all keys from a header. works on header classes as well.
+
+#### Example
+```javascript
+jstore.clear('header');
+
+jstore.get('header').clear();
+```
+***
+### Push 
+Pushes a value into an array. only works if the value of a key is an array.
+
+#### Example
+```javascript
+jstore.push('header', 'key', 'value to push')
+```
+***
