@@ -1,8 +1,9 @@
 Jstore commands were made to mimic a key value databases api so if you've ever used one you can figure out how to use them fairly easily.
 
 ## Table of contents
-[Set](https://github.com/Naira0terminator/jstore/wiki/Commands#set)
-[Get(https://github.com/Naira0terminator/jstore/wiki/Commands#get)
+* [Set](https://github.com/Naira0terminator/jstore/wiki/Commands#set)
+* [Get](https://github.com/Naira0terminator/jstore/wiki/Commands#get)
+* [Delete](https://github.com/Naira0terminator/jstore/wiki/Commands#delete)
 
 ### Set
 sets data to a given header. the data can be anything except a nested javascript object a normal one is fine.
@@ -34,4 +35,16 @@ const header = jstore.get('header');
 header.set('key', 'value);
 
 console.log(header.get('key'); // Output: value
+```
+
+### Delete
+Deletes a key or a header of no key is provided.
+
+#### Example
+```javascript
+// Deletes a key
+jstore.delete('header', 'key');
+
+// deletes a header
+jstore.delete('header');
 ```
