@@ -114,6 +114,6 @@ returns true if a provided key exists.
 
 #### Example
 ```javascript
-jstore.keyExists('header', 'key);
+jstore.keyExists('header', 'key');
 ```
 ***
