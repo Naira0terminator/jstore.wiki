@@ -5,8 +5,9 @@ Jstore commands were made to mimic a key value databases api so if you've ever u
 * [Get](https://github.com/Naira0terminator/jstore/wiki/Commands#get)
 * [Delete](https://github.com/Naira0terminator/jstore/wiki/Commands#delete)
 * [Clear](https://github.com/Naira0terminator/jstore/wiki/Commands#clear)
-* [Push](https://github.com/Naira0terminator/jstore/wiki/Commands#push)
-* [pop](https://github.com/Naira0terminator/jstore/wiki/Commands#pop)
+* [Push & Pop](https://github.com/Naira0terminator/jstore/wiki/Commands#push--pop)
+* [Incr & Decr](https://github.com/Naira0terminator/jstore/wiki/Commands#incr--decr)
+* [createHeader](https://github.com/Naira0terminator/jstore/wiki/Commands#createheader)
 
 ***
 
@@ -69,10 +70,31 @@ Pushes or pops a value into an array. only works if the value of a key is an arr
 
 #### Example
 ```javascript
-// to push
+// pushes a value to the end of the array
 jstore.push('header', 'key', 'value to push');
 
-// to pop
+// removes the last element of an array
 jstore.pop('header', 'key', 'value to pop');
 ```
 ***
+### Incr & Decr
+Increments or decrements the value of a key if it is a number.
+
+#### Example
+```javascript
+// increases value of key by 50
+jstore.incr('header', 'key', 50);
+
+// decreases value of key by 50
+jstore.decr('header', 'key' 50);
+```
+***
+### createHeader 
+Creates a header if it does not exist and returns it as an object. 
+
+#### Example
+```javascript
+const header = jstore.createHeader('my header');
+
+console.log(header.name); // Output: my header
+```
