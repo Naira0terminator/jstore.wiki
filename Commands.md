@@ -6,6 +6,7 @@ Jstore commands were made to mimic a key value databases api so if you've ever u
 * [Delete](https://github.com/Naira0terminator/jstore/wiki/Commands#delete)
 * [Clear](https://github.com/Naira0terminator/jstore/wiki/Commands#clear)
 * [Push](https://github.com/Naira0terminator/jstore/wiki/Commands#push)
+* [pop](https://github.com/Naira0terminator/jstore/wiki/Commands#pop)
 
 ***
 
@@ -63,11 +64,15 @@ jstore.clear('header');
 jstore.get('header').clear();
 ```
 ***
-### Push 
-Pushes a value into an array. only works if the value of a key is an array.
+### Push & Pop
+Pushes or pops a value into an array. only works if the value of a key is an array.
 
 #### Example
 ```javascript
-jstore.push('header', 'key', 'value to push')
+// to push
+jstore.push('header', 'key', 'value to push');
+
+// to pop
+jstore.pop('header', 'key', 'value to pop');
 ```
 ***
