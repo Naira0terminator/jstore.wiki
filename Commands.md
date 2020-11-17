@@ -19,3 +19,14 @@ jstore.set('header', {
   array: ['e0', 'e1, 'e2', 'e3']
   });
 ```
+
+### Get
+Gets data from a provided header and key. if no key is provided then it will get the header as a class that has most of the normal jstore commands.
+
+#### Example
+```javascript
+const header = jstore.get('header');
+header.set('key', 'value);
+
+console.log(header.get('key'); // Output: value
+```
