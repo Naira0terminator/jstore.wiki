@@ -8,6 +8,8 @@ Jstore commands were made to mimic a key value databases api so if you've ever u
 * [Push & Pop](https://github.com/Naira0terminator/jstore/wiki/Commands#push--pop)
 * [Incr & Decr](https://github.com/Naira0terminator/jstore/wiki/Commands#incr--decr)
 * [createHeader](https://github.com/Naira0terminator/jstore/wiki/Commands#createheader)
+* [headerExists](https://github.com/Naira0terminator/jstore/wiki/Commands#headerexists)
+* [keyExists](https://github.com/Naira0terminator/jstore/wiki/Commands#keyexists)
 
 ***
 
@@ -98,3 +100,20 @@ const header = jstore.createHeader('my header');
 
 console.log(header.name); // Output: my header
 ```
+***
+### headerExists
+returns true if the provided header exists.
+
+#### Example
+```javascript
+jstore.headerExists('header');
+```
+***
+### keyExists
+returns true if a provided key exists.
+
+#### Example
+```javascript
+jstore.keyExists('header', 'key);
+```
+***
