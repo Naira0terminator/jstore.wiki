@@ -10,6 +10,11 @@ Jstore commands were made to mimic a key value databases api so if you've ever u
 * [createHeader](https://github.com/Naira0terminator/jstore/wiki/Commands#createheader)
 * [headerExists](https://github.com/Naira0terminator/jstore/wiki/Commands#headerexists)
 * [keyExists](https://github.com/Naira0terminator/jstore/wiki/Commands#keyexists)
+* [Keys](https://github.com/Naira0terminator/jstore/wiki/Commands#keys)
+* [Values](https://github.com/Naira0terminator/jstore/wiki/Commands#values)
+* [Headers](https://github.com/Naira0terminator/jstore/wiki/Commands#headers)
+* [Length](https://github.com/Naira0terminator/jstore/wiki/Commands#length)
+* [Entries](https://github.com/Naira0terminator/jstore/wiki/Commands#entries)
 
 ***
 
@@ -117,3 +122,42 @@ returns true if a provided key exists.
 jstore.keyExists('header', 'key');
 ```
 ***
+### Keys
+Returns an array of keys from the working header.
+
+#### Example
+```javascript
+jstore.keys('header');
+```
+***
+### Values
+Returns an array of values from the working header.
+
+#### Example
+```javascript
+jstore.values('header');
+```
+***
+### Headers
+Returns an array of all headers from the working jstore file as classes. this is particularly useful for iterating over headers.
+#### Example
+```javascript
+// clears all headers in the working jstore file.
+jstore.headers.forEach(header => header.clear());
+```
+***
+### Length
+Returns the total amount of headers in the working jstore file
+#### Example
+```javascript
+jstore.headers
+```
+***
+### Entries
+returns all the keys and values of a header. only works on header classes.
+
+#### Example
+```javascript
+const header = jstore.get('header');
+header.entries
+```
