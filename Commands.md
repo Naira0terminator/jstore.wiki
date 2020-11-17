@@ -1,7 +1,8 @@
 Jstore commands were made to mimic a key value databases api so if you've ever used one you can figure out how to use them fairly easily.
 
 ## Table of contents
-[set](https://github.com/Naira0terminator/jstore/wiki/Commands#set)
+[Set](https://github.com/Naira0terminator/jstore/wiki/Commands#set)
+[Get(https://github.com/Naira0terminator/jstore/wiki/Commands#get)
 
 ### Set
 sets data to a given header. the data can be anything except a nested javascript object a normal one is fine.
@@ -25,6 +26,10 @@ Gets data from a provided header and key. if no key is provided then it will get
 
 #### Example
 ```javascript
+// getting a key from a header
+jstore.get('header', 'key');
+
+// getting a header as an object.
 const header = jstore.get('header');
 header.set('key', 'value);
 
