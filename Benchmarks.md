@@ -24,3 +24,5 @@ jstore.incr() // average 135ms
 Obviously speed entirely depends on the number of lines the file has but it is still fairly fast on even a massive file. ofc a file with 50k lines is unrealistic for its use case.
 
 if you would like to run these tests yourself you can use the tests.js file in the test folder. your results may vary depending on your system.
+
+an additional note is that most actions that only get data or check the integrity of data on a single header will be much faster then setting data due to the fact it will only parse the given header rather then the whole file saving a lot of time.
