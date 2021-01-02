@@ -154,10 +154,11 @@ jstore.headers
 ```
 ***
 ### Entries
-returns all the keys and values of a header. only works on header classes.
+returns all the keys and values of a header as a JavaScript object. only works on header classes.
 
 #### Example
 ```javascript
 const header = jstore.get('header');
-header.entries
+
+console.log(header.entries.myKey); 
 ```
