@@ -5,5 +5,5 @@ the main intent of the project is to be used for setting small amounts of data o
 you can use jstore as a database although its not recommended.
 
 ***
-* [Commands](https://github.com/Naira0terminator/jstore/wiki/Commands)
+* [API](https://github.com/Naira0terminator/jstore/wiki/API)
 * [Benchmarks](https://github.com/Naira0terminator/jstore/wiki/Benchmarks)
