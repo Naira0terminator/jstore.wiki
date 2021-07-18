@@ -1,20 +1,20 @@
 Jstore commands were made to mimic a key value databases api so if you've ever used one you can figure out how to use them fairly easily.
 
 ## Table of contents
-* [Set](https://github.com/Naira0terminator/jstore/wiki/Commands#set)
-* [Get](https://github.com/Naira0terminator/jstore/wiki/Commands#get)
-* [Delete](https://github.com/Naira0terminator/jstore/wiki/Commands#delete)
-* [Clear](https://github.com/Naira0terminator/jstore/wiki/Commands#clear)
-* [Push & Pop](https://github.com/Naira0terminator/jstore/wiki/Commands#push--pop)
-* [Incr & Decr](https://github.com/Naira0terminator/jstore/wiki/Commands#incr--decr)
-* [createHeader](https://github.com/Naira0terminator/jstore/wiki/Commands#createheader)
-* [headerExists](https://github.com/Naira0terminator/jstore/wiki/Commands#headerexists)
-* [keyExists](https://github.com/Naira0terminator/jstore/wiki/Commands#keyexists)
-* [Keys](https://github.com/Naira0terminator/jstore/wiki/Commands#keys)
-* [Values](https://github.com/Naira0terminator/jstore/wiki/Commands#values)
-* [Headers](https://github.com/Naira0terminator/jstore/wiki/Commands#headers)
-* [Length](https://github.com/Naira0terminator/jstore/wiki/Commands#length)
-* [Entries](https://github.com/Naira0terminator/jstore/wiki/Commands#entries)
+* [Set](https://github.com/Naira0terminator/jstore/wiki/API#set)
+* [Get](https://github.com/Naira0terminator/jstore/wiki/API#get)
+* [Delete](https://github.com/Naira0terminator/jstore/wiki/API#delete)
+* [Clear](https://github.com/Naira0terminator/jstore/wiki/API#clear)
+* [Push & Pop](https://github.com/Naira0terminator/jstore/wiki/API#push--pop)
+* [Incr & Decr](https://github.com/Naira0terminator/jstore/wiki/API#incr--decr)
+* [createHeader](https://github.com/Naira0terminator/jstore/wiki/API#createheader)
+* [headerExists](https://github.com/Naira0terminator/jstore/wiki/API#headerexists)
+* [keyExists](https://github.com/Naira0terminator/jstore/wiki/API#keyexists)
+* [Keys](https://github.com/Naira0terminator/jstore/wiki/API#keys)
+* [Values](https://github.com/Naira0terminator/jstore/wiki/API#values)
+* [Headers](https://github.com/Naira0terminator/jstore/wiki/APIs#headers)
+* [Length](https://github.com/Naira0terminator/jstore/wiki/API#length)
+* [Entries](https://github.com/Naira0terminator/jstore/wiki/API#entries)
 
 ***
 
